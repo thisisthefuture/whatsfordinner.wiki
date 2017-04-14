@@ -2,7 +2,7 @@
 This space is a scratchpad to track ideas and potential improvements.
 
 ## Current target users 
-Active Swarm checkin users. OR people who have a robust history of checkins.
+Active Swarm checkin users OR people who have a robust history of Swarm/Foursquare checkins.
 
 ## App's purpose
 Bubbling up old gems to eat at that you've been to but forgot about. I may be the only person in the world with this problem. :blush:
