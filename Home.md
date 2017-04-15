@@ -26,8 +26,10 @@ I may be the only person in the world with this problem. :blush:
     - [ ] new user, got some old check-in data
     - [ ] existing user, new check-ins to be aware of
     - [ ] what happens if can't talk to Swarm or DB
+- [ ] Improve perf
+- [ ] Improve cookie usage (e.g., still need to log when refreshing within a single browser session)
 
 ## Future Plans
-- [ ] Expand to provide a centralized place to track restaurant suggestions
+- [ ] Expand to provide a centralized place to track restaurant suggestions (e.g., Facebook M integration?)
 - [ ] Give some love to non-Swarm / Foursquare users who have their own cache of places visited. (e.g., Android users with their Google Places API)
 - [ ] Try out iOS development and make an app
