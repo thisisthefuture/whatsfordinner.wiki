@@ -14,7 +14,7 @@ Bubbling up old gems to eat at that you've been to but forgot about. I may be th
     - [ ] YES! I love this place
     - [ ] This place is closed
     - [ ] The last visited date is incorrect
-- [ ] Add logic so places with multiple names are displayed is an unambiguous way
+- [ ] Add logic so places with multiple names are displayed is an unambiguous way (e.g., try out the foursquare API to get neighborhood information for a city)
 - [ ] Make the city/geography of suggestions be variable/dynamic (e.g., user specified, from a list, or from physical location. Currently hardcoded to "Seattle")
 - [ ] Provide a default set of suggestions if the user's checkins are all too recent. The current threshold is 10+ days and it personally feels too recent.
 - [ ] Update known places if their isClosed property has changed, or if their category is no longer a supported category (e.g., restaurant) and is now something irrelevant.... like a sex spa... 😓 
