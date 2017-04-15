@@ -2,7 +2,7 @@
 This space is a scratchpad to track ideas and potential improvements.
 
 ## Current target users 
-Active Swarm checkin users OR people who have a robust history of Swarm/Foursquare checkins.
+Active Swarm check-in users OR people who have a robust history of Swarm/Foursquare check-in.
 
 ## App's purpose
 To answer the question, "where to eat tonight?" with old gems you've been to before.
@@ -17,9 +17,9 @@ I may be the only person in the world with this problem. :blush:
     - [ ] The last visited date is incorrect
 - [ ] Add logic so places with multiple names are displayed is an unambiguous way (e.g., try out the foursquare API to get neighborhood information for a city)
 - [ ] Make the city/geography of suggestions be variable/dynamic (e.g., user specified, from a list, or from physical location. Currently hardcoded to "Seattle")
-- [ ] Provide a default set of suggestions if the user's checkins are all too recent. The current threshold is 10+ days and it personally feels too recent.
+- [ ] Provide a default set of suggestions if the user's check-inare all too recent. The current threshold is 10+ days and it personally feels too recent.
 - [ ] Update known places if their isClosed property has changed, or if their category is no longer a supported category (e.g., restaurant) and is now something irrelevant.... like a sex spa... 😓 
-- [ ] Add logic for periodic update of user's checkins 
+- [ ] Add logic for periodic update of user's check-in
 - [ ] Figure out how to add test cases
     - [ ] new user, no check-in data
     - [ ] new user, only recent check-in data
