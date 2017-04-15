@@ -5,7 +5,7 @@ This space is a scratchpad to track ideas and potential improvements.
 Active Swarm check-in users OR people who have a robust history of Swarm/Foursquare check-in.
 
 ## App's purpose
-To answer the question, "where to eat tonight?" with old gems you've been to before.
+To help you recall old gems and answer the question, "where to eat tonight?".
 I may be the only person in the world with this problem. :blush:
 
 ## Things to still do
