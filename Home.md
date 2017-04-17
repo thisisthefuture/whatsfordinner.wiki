@@ -28,6 +28,8 @@ I may be the only person in the world with this problem. :blush:
     - [ ] what happens if can't talk to Swarm or DB
 - [ ] Improve perf
 - [ ] Improve cookie usage (e.g., still need to log when refreshing within a single browser session)
+- [ ] Filter results to those that are open *at that moment*
+- [ ] Weight closer places higher
 
 ## Future Plans
 - [ ] Expand to provide a centralized place to track restaurant suggestions (e.g., Facebook M integration?)
